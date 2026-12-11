@@ -1057,11 +1057,10 @@ const GALLERY_CONFIG = {
       id: 'plantas', label: 'Plantas',
       subs: [
         { id: 'pl-implantacao', label: 'Implantação' },
-        { id: 'pl-tipo-0105',   label: 'Tipo 01/05' },
-        { id: 'pl-tipo-0204',   label: 'Tipo 02/04' },
-        { id: 'pl-tipo-03',     label: 'Tipo 03' },
-        { id: 'pl-tipo-06',     label: 'Tipo 06' },
-        { id: 'pl-decorados',   label: 'Decorados' },
+        { id: 'pl-65',          label: '65 m²' },
+        { id: 'pl-81',          label: '81 m² · Duplex' },
+        { id: 'pl-88',          label: '88 m²' },
+        { id: 'pl-118',         label: '118 m² · Duplex' },
       ]
     },
   ],
@@ -1084,104 +1083,81 @@ const plant = (subCategory, title, path) =>
 const render = (subCategory, title, path, subtitle) =>
   add('plantas', subCategory, title, path, { subtitle });
 
-// Títulos e agrupamento conforme o conteúdo do Symmetry. Arquivos em assets/EXTERNAS, INTERNAS, LIVINGS, PLANTAS e masterplan.
+// Títulos e agrupamento conforme o book "Symmetry". Arquivos em assets/imagens, assets/plantas e assets/masterplan.
 // ═══ FACHADAS ═══
-add('fachadas', 'fa-fachadas', 'Torres ao Entardecer', 'EXTERNAS/RSF_RP41_ST_01_Fachada_R07.jpg');
-add('fachadas', 'fa-fachadas', 'Fachada Noturna', 'EXTERNAS/RSF_RP41_ST_02_Fachada_R06.jpg');
-add('fachadas', 'fa-fachadas', 'Fachada e Paisagismo', 'EXTERNAS/RSF_RP41_ST1_R01_04_Fachada.jpg');
-add('fachadas', 'fa-fachadas', 'Portaria', 'EXTERNAS/RSF_RP41_ST1_R07_03_Portaria.jpg');
-add('fachadas', 'fa-aereas', 'Varandas e Vista da Cidade', 'EXTERNAS/RSF_RP41_ST_R02_29_Voo_Passaro_Fachada.jpg');
-add('fachadas', 'fa-aereas', 'Cobertura ao Pôr do Sol', 'EXTERNAS/RSF_RP41_ST_R02_25_Voo_Passaro_C01.jpg');
-add('fachadas', 'fa-aereas', 'Torre ao Anoitecer', 'EXTERNAS/RSF_RP41_ST1_R04_24_Voo_passaro.jpg');
-add('fachadas', 'fa-aereas', 'Torres ao Crepúsculo', 'EXTERNAS/RSF_RP41_ST1_R04_25_Voo de Passaro.jpg');
-add('fachadas', 'fa-aereas', 'Vista Aérea das Piscinas', 'EXTERNAS/RSF_RP41_ST1_R04_23_Voo de Passaro Piscina.jpg');
+add('fachadas', 'fa-fachadas', 'Fachada', 'imagens/Fachada.jpg');
+add('fachadas', 'fa-fachadas', 'Portaria', 'imagens/Portaria.jpg');
+add('fachadas', 'fa-aereas', 'Voo Piscina', 'imagens/Voo_Piscina.jpg');
+add('fachadas', 'fa-aereas', 'Voo Sky Bar', 'imagens/Voo_Sky_Bar.jpg');
 
 // ═══ LAZER ═══
-add('lazer', 'lz-piscinas', 'Piscina com Borda Infinita', 'EXTERNAS/RSF_RP41_ST_17_Piscina molhado_011.jpg');
-add('lazer', 'lz-piscinas', 'Piscina Coberta', 'EXTERNAS/RSF_RP41_ST1_R04_14_Piscina Coberta.jpg');
-add('lazer', 'lz-piscinas', 'Piscina Family Space', 'EXTERNAS/RSF_RP41_ST1_R04_20_Piscina Family Space.jpg');
-add('lazer', 'lz-piscinas', 'Family Space e Piscina Rooftop', 'EXTERNAS/RSF_RP41_ST1_R03_27_Voo Family Space.jpg');
-add('lazer', 'lz-piscinas', 'Piscina Aquecida', 'EXTERNAS/RSF_RP41_ST1_COLOR_28_Sauna01.jpg');
-add('lazer', 'lz-piscinas', 'Piscina Infantil', 'EXTERNAS/RSF_RP41_ST1_R01_16_Piscina infantil.jpg');
-add('lazer', 'lz-piscinas', 'Piso Molhado', 'EXTERNAS/RSF_RP41_ST1_R02_15_Piso Molhado_v1.jpg');
-add('lazer', 'lz-esportes', 'Quadra de Tênis', 'EXTERNAS/RSF_RP41_ST_R02_06_Quadra Tennis.jpg');
-add('lazer', 'lz-esportes', 'Beach Tennis', 'EXTERNAS/RSF_RP41_ST1_R03_13_Beach Tennis.jpg');
-add('lazer', 'lz-esportes', 'Quadra Poliesportiva', 'EXTERNAS/RSF_RP41_ST1_R04_07_Quadra Poliesportiva.jpg');
-add('lazer', 'lz-esportes', 'Pista de Patins', 'EXTERNAS/RSF_RP41_ST1_R02_10_Pista_de_patins.jpg');
-add('lazer', 'lz-esportes', 'Apoio da Quadra', 'INTERNAS/RSF_RP41_Apoio_Quadra_HR.jpg');
-add('lazer', 'lz-convivencia', 'Praça de Encontro', 'EXTERNAS/RSF_RP41_ST1_R03_09_Praca_encontro_v1.jpg');
-add('lazer', 'lz-convivencia', 'Estar e Bate-papo Rooftop', 'EXTERNAS/RSF_RP41_ST1_R03_22_Descanso_Estar_Bate_Papo_Rooftop.jpg');
-add('lazer', 'lz-convivencia', 'Praça do Piquenique', 'EXTERNAS/RSF_RP41_ST1_R05_05_Praca Piquinique.jpg');
-add('lazer', 'lz-convivencia', 'Praça entre Prédios', 'EXTERNAS/RSF_RP41_ST1_R05_18_Praca entre predios.jpg');
-add('lazer', 'lz-convivencia', 'Churrasqueira', 'EXTERNAS/RSF_RP41_ST1_R03_12_Churrasqueira.jpg');
-add('lazer', 'lz-convivencia', 'Family Space', 'EXTERNAS/RSF_RP41_ST1_19_Family_Space_R01.jpg');
-add('lazer', 'lz-convivencia', 'Family Space – Vista 2', 'EXTERNAS/RSF_RP41_ST1_19_Family_Space_R02.jpg');
-add('lazer', 'lz-convivencia', 'Playground', 'EXTERNAS/RSF_RP41_ST1_11_R03_Playground.jpg');
-add('lazer', 'lz-convivencia', 'Pet Place', 'EXTERNAS/RSF_RP41_ST_08_Pet Place_R02.jpg');
+add('lazer', 'lz-piscinas', 'Piscina', 'imagens/Piscina.jpg');
+add('lazer', 'lz-piscinas', 'Piscina – Vista 2', 'imagens/Piscina_Vista_2.jpg');
+add('lazer', 'lz-piscinas', 'Piscina Infantil', 'imagens/Piscina_Infantil.jpg');
+add('lazer', 'lz-piscinas', 'Prainha', 'imagens/Prainha.jpg');
+add('lazer', 'lz-esportes', 'Beach Tennis', 'imagens/Beach_Tennis.jpg');
+add('lazer', 'lz-esportes', 'Quadra Poliesportiva', 'imagens/Quadra_Poliesportiva.jpg');
+add('lazer', 'lz-convivencia', 'Churrasqueira', 'imagens/Churrasqueira.jpg');
+add('lazer', 'lz-convivencia', 'Churrasqueira – Vista 2', 'imagens/Churrasqueira_Vista_2.jpg');
+add('lazer', 'lz-convivencia', 'Lounge', 'imagens/Lounge.jpg');
+add('lazer', 'lz-convivencia', 'Playground', 'imagens/Playground.jpg');
+add('lazer', 'lz-convivencia', 'Pet Place', 'imagens/Pet_Place.jpg');
+add('lazer', 'lz-convivencia', 'Espaço Family', 'imagens/Espaco_Family.jpg');
+add('lazer', 'lz-convivencia', 'Horta', 'imagens/Horta.jpg');
 
 // ═══ ÁREAS COMUNS ═══
-add('areas-comuns', 'ac-social', 'Lobby', 'INTERNAS/RSF_RP41_Lobby_HR.jpg');
-add('areas-comuns', 'ac-social', 'Espaço Gourmet', 'INTERNAS/RSF_RP41_Gourmet_HR.jpg');
-add('areas-comuns', 'ac-social', 'Salão de Festas Adulto', 'INTERNAS/RSF_RP41_Festas_Adulto_HR.jpg');
-add('areas-comuns', 'ac-social', 'Salão de Festas Infantil', 'INTERNAS/RSF_RP41_Salao_Festas_Infantil_HR.jpg');
-add('areas-comuns', 'ac-social', 'Brinquedoteca', 'INTERNAS/RSF_RP41_Brinquedoteca_HR.jpg');
-add('areas-comuns', 'ac-social', 'Sport Bar', 'INTERNAS/RSF_RP41_Sport_Bar_01_HR 1.jpg');
-add('areas-comuns', 'ac-social', 'Sport Bar – Carteado', 'INTERNAS/RSF_RP41_Sport_Bar_02_HR 1.jpg');
-add('areas-comuns', 'ac-social', 'Sala de Jogos', 'INTERNAS/RSF_RP41_Sala_Jogos_HR.jpg');
-add('areas-comuns', 'ac-social', 'Cinema', 'INTERNAS/RSF_RP41_Cinema_HR.jpg');
-add('areas-comuns', 'ac-social', 'Espaço Youtuber', 'INTERNAS/RSF_RP41_Espaco_Youtube_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Coworking', 'INTERNAS/RSF_RP41_Coworking_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Sala de Reunião', 'INTERNAS/RSF_RP41_Reuniao_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Mini Market', 'INTERNAS/RSF_RP41_Mini_Market_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Delivery', 'INTERNAS/RSF_RP41_Delivery_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Depósitos', 'INTERNAS/RSF_RP41_Deposito_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Bicicletário', 'INTERNAS/RSF_RP41_Bicicletario_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Car Wash', 'INTERNAS/RSF_RP41_Car_Wash_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Pet Care', 'INTERNAS/RSF_RP41_Pet_Care_HR.jpg');
-add('areas-comuns', 'ac-servicos', 'Beauty', 'INTERNAS/RSF_RP41_Beauty_HR.jpg');
+add('areas-comuns', 'ac-social', 'Hall', 'imagens/Hall.jpg');
+add('areas-comuns', 'ac-social', 'Salão de Festas', 'imagens/Salao_de_Festas.jpg');
+add('areas-comuns', 'ac-social', 'Salão de Festas – Vista 2', 'imagens/Salao_de_Festas_Vista_2.jpg');
+add('areas-comuns', 'ac-social', 'Salão de Festas – Vista 3', 'imagens/Salao_de_Festas_Vista_3.jpg');
+add('areas-comuns', 'ac-social', 'Adega', 'imagens/Adega.jpg');
+add('areas-comuns', 'ac-social', 'Brinquedoteca', 'imagens/Brinquedoteca.jpg');
+add('areas-comuns', 'ac-social', 'Espaço Teens', 'imagens/Espaco_Teens.jpg');
+add('areas-comuns', 'ac-social', 'Sports Gourmet', 'imagens/Sports_Gourmet.jpg');
+add('areas-comuns', 'ac-social', 'Sports Gourmet – Vista 2', 'imagens/Sports_Gourmet_Vista_2.jpg');
+add('areas-comuns', 'ac-social', 'Sky Bar', 'imagens/Sky_Bar.jpg');
+add('areas-comuns', 'ac-social', 'Sky Bar – Vista 2', 'imagens/Sky_Bar_Vista_2.jpg');
+add('areas-comuns', 'ac-social', 'Espaço Youtuber', 'imagens/Espaco_Youtuber.jpg');
+add('areas-comuns', 'ac-servicos', 'Coworking', 'imagens/Coworking.jpg');
+add('areas-comuns', 'ac-servicos', 'Espaço Beleza', 'imagens/Espaco_Beleza.jpg');
+add('areas-comuns', 'ac-servicos', 'Delivery', 'imagens/Delivery.jpg');
+add('areas-comuns', 'ac-servicos', 'Espaço para Mini Market', 'imagens/Mini_Market.jpg');
+add('areas-comuns', 'ac-servicos', 'Depósito Privativo', 'imagens/Deposito_Privativo.jpg');
+add('areas-comuns', 'ac-servicos', 'Bicicletário', 'imagens/Bicicletario.jpg');
+add('areas-comuns', 'ac-servicos', 'Car Wash', 'imagens/Car_Wash.jpg');
 
 // ═══ BEM-ESTAR ═══
-add('bem-estar', 'be-fitness', 'Academia', 'INTERNAS/RSF_RP41_Fitness_Ang_B_HR.jpg');
-add('bem-estar', 'be-fitness', 'Academia – Vista Panorâmica', 'INTERNAS/RSF_RP41_Fitness_Ang_D_HR.jpg');
-add('bem-estar', 'be-fitness', 'Sala de Ciclismo', 'INTERNAS/RSF_RP41_Ciclismo_HR.jpg');
-add('bem-estar', 'be-fitness', 'Pilates', 'INTERNAS/RSF_RP41_Pilates_HR.jpg');
-add('bem-estar', 'be-fitness', 'Fitness Externo', 'EXTERNAS/RSF_RP41_ST1_R05_21_Fitness externo.jpg');
-add('bem-estar', 'be-spa', 'Spa', 'INTERNAS/RSF_RP41_Spa_HR.jpg');
-add('bem-estar', 'be-spa', 'Sauna', 'INTERNAS/RSF_RP41_Sauna_HR.jpg');
-add('bem-estar', 'be-spa', 'Sala de Massagem', 'INTERNAS/RSF_RP41_Massagem_HR.jpg');
+add('bem-estar', 'be-fitness', 'Academia', 'imagens/Academia.jpg');
+add('bem-estar', 'be-fitness', 'Sala de Ginástica', 'imagens/Sala_de_Ginastica.jpg');
+add('bem-estar', 'be-spa', 'Sauna', 'imagens/Sauna.jpg');
+add('bem-estar', 'be-spa', 'Spa', 'imagens/Spa.jpg');
 
 // ═══ PLANTAS / pl-implantacao ═══
-plant('pl-implantacao', 'Implantação Geral', 'PLANTAS/IMPLANTAÇÕES/IMPL GERAL_v2.jpg');
-plant('pl-implantacao', 'Implantação Geral (Sem Fundo)', 'PLANTAS/IMPLANTAÇÕES/PL_IMPLANTACAO_HR_SEM FUNDO.jpg');
-plant('pl-implantacao', 'Implantação Rooftop', 'PLANTAS/IMPLANTAÇÕES/RSF_RP41_FP1_R04_20_Implantacao_Rooftop.jpg');
+plant('pl-implantacao', 'Implantação – Átrio e Lazer', 'plantas/Implantacao_Atrio_Lazer.jpg');
+plant('pl-implantacao', 'Implantação Rooftop', 'plantas/Implantacao_Rooftop.jpg');
 plant('pl-implantacao', 'Masterplan', 'masterplan/Masterplan.jpg');
 
-// Cada tipo: planta humanizada + perspectiva (living) + planta ampliada
-// ═══ PLANTAS / pl-tipo-0105 ═══
-plant('pl-tipo-0105', 'Planta Tipo 01/05', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_01_05_HR.jpg');
-render('pl-tipo-0105', 'Living – Tipo 01/05', 'LIVINGS/RSF_RP41_Living_01_HR.jpg', 'Tipo 01/05');
-plant('pl-tipo-0105', 'Tipo 01/05 – Ampliado', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_01_05_Ampliado_HR.jpg');
+// Cada metragem: planta humanizada + perspectiva (living) + planta ampliada / opção
+// ═══ PLANTAS / pl-65 ═══
+plant('pl-65', 'Planta 65 m² · Finais 03 e 04 · 2 vagas', 'plantas/Planta_65m2.jpg');
+render('pl-65', 'Living de 65 m²', 'plantas/Living_65m2.jpg', '65 m²');
+plant('pl-65', 'Planta 65 m² · Opção Sala Ampliada', 'plantas/Planta_65m2_Sala_Ampliada.jpg');
 
-// ═══ PLANTAS / pl-tipo-0204 ═══
-plant('pl-tipo-0204', 'Planta Tipo 02/04', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_02_04_HR.jpg');
-render('pl-tipo-0204', 'Living – Tipo 02/04', 'LIVINGS/RSF_RP41_Living_02_HR.jpg', 'Tipo 02/04');
-plant('pl-tipo-0204', 'Tipo 02/04 – Ampliado', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_02_04_Ampliado_HR.jpg');
+// ═══ PLANTAS / pl-81 ═══
+plant('pl-81', 'Planta 81 m² Duplex · Pavimento Inferior · Finais 07 e 08', 'plantas/Planta_81m2_Duplex_Inferior.jpg');
+render('pl-81', 'Living de 81 m² (Duplex)', 'plantas/Living_81m2_Duplex.jpg', '81 m² Duplex');
+plant('pl-81', 'Planta 81 m² Duplex · Pavimento Superior', 'plantas/Planta_81m2_Duplex_Superior.jpg');
+render('pl-81', 'Duplex 81 m² · Corte', 'plantas/Duplex_81m2_Corte.jpg', '81 m² Duplex');
 
-// ═══ PLANTAS / pl-tipo-03 ═══
-plant('pl-tipo-03', 'Planta Tipo 03', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_03_HR.jpg');
-render('pl-tipo-03', 'Living – Tipo 03', 'LIVINGS/RSF_RP41_Living_03_HR.jpg', 'Tipo 03');
-plant('pl-tipo-03', 'Tipo 03 – Ampliado', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_03_Ampliado_HR.jpg');
+// ═══ PLANTAS / pl-88 ═══
+plant('pl-88', 'Planta 88 m² · Finais 01, 02, 05 e 06 · 2 ou 3 vagas', 'plantas/Planta_88m2.jpg');
+render('pl-88', 'Living de 88 m²', 'plantas/Living_88m2.jpg', '88 m²');
+plant('pl-88', 'Planta 88 m² · Opção Sala Ampliada', 'plantas/Planta_88m2_Sala_Ampliada.jpg');
 
-// ═══ PLANTAS / pl-tipo-06 ═══
-plant('pl-tipo-06', 'Planta Tipo 06', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_06_HR.jpg');
-render('pl-tipo-06', 'Living – Tipo 06', 'LIVINGS/RSF_RP41_Living_06_HR.jpg', 'Tipo 06');
-plant('pl-tipo-06', 'Tipo 06 – Ampliado', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_06_Ampliado_HR.jpg');
-
-// ═══ PLANTAS / pl-decorados ═══
-plant('pl-decorados', 'Tipo Decorado 01', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_Decorado_01_HR.jpg');
-render('pl-decorados', 'Decorado 01', 'INTERNAS/RSF_RP41_Decorado_01_A4.jpg', 'Decorado 01');
-plant('pl-decorados', 'Tipo Decorado 02', 'PLANTAS/TIPOS_DECORADOS/RSF_RP41_Tipo_Decorado_02_HR copy.jpg');
-render('pl-decorados', 'Decorado 02 – Living e Cozinha', 'INTERNAS/RSF_RP41_Decorado_02_HR.jpg', 'Decorado 02');
+// ═══ PLANTAS / pl-118 ═══
+plant('pl-118', 'Planta 118 m² Duplex · Pavimento Inferior · Finais 03 e 04', 'plantas/Planta_118m2_Duplex_Inferior.jpg');
+render('pl-118', 'Living de 118 m² (Duplex)', 'plantas/Living_118m2_Duplex.jpg', '118 m² Duplex');
+plant('pl-118', 'Planta 118 m² Duplex · Pavimento Superior', 'plantas/Planta_118m2_Duplex_Superior.jpg');
 
 // Versão otimizada p/ o lightbox (assets/large/*.jpg, ~2560px) — os originais pesam 10–30 MB
 GALLERY_CONFIG.items.forEach(it => {

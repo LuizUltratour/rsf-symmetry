@@ -26,7 +26,7 @@ O S3 diferencia maiúsculas e minúsculas: os caminhos no código precisam ser i
 
 ## Plantas
 
-Submenus: Implantação · Tipo 01/05 · Tipo 02/04 · Tipo 03 · Tipo 06 · Decorados. Em cada tipo: planta humanizada, perspectiva (living) e planta ampliada, lado a lado.
+Submenus: Implantação · 65 m² · 81 m² Duplex · 88 m² · 118 m² Duplex. Em cada metragem: planta humanizada, perspectiva (living) e planta ampliada/opção, lado a lado.
 ## Adicionar imagem
 
 1. Coloque o original em `assets/imagens/` ou `assets/plantas/`.
@@ -55,6 +55,5 @@ Chamadas: `GaleriaImagens(1)`, `GaleriaPlantas(1)`, `AbrirGaleriaVideos(1)`, `Ab
 
 ## Pendências
 
-- Logo: `assets/logo.png` é o antigo (117×26 px) — substituir por versão em alta.
 - Panoramas 360° (`assets/360/web/` e `assets/thumbs/360/`) e vídeo.
 - Andamento da obra: dados até set/2026 em `obras.html`.
