@@ -29,16 +29,14 @@ $jpgEnc = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Ob
 $imgs = Get-ChildItem -LiteralPath $assets -Recurse -File |
         Where-Object { $_.Extension -match '(?i)\.(jpe?g|png)$' -and
                        $_.FullName -notmatch '[\\/](thumbs|large|video|videos|360|lib|obras)[\\/]' -and
-                       $_.FullName -notmatch '[\\/]A4[\\/]' -and
+                       ($_.FullName -notmatch '[\\/]A4[\\/]' -or $_.Name -match '^RSF_RP41_Decorado_01_A4') -and
                        $_.Name -notmatch '^(bg|close|logo|voltar|proximo)' -and
                        $_.FullName -notmatch '[\\/]ANTERIORES[\\/]' }
 
-# Pastas de origem -> pastas padrao em thumbs\ e large\ (curingas evitam acentos no script).
-# Das pastas A4 so entram as imagens sem original em alta (Decorado_01).
+# Espelha a mesma estrutura de assets\ (EXTERNAS, INTERNAS, LIVINGS, PLANTAS, masterplan).
+# Das pastas A4 so entra a imagem sem original em alta (Decorado_01), gravada em INTERNAS\.
 function Get-WebPath($rel) {
   $name = Split-Path $rel -Leaf
-  if ($rel -like 'LIVINGS\*') { return "LIVING\$name" }
-  if ($rel -like 'PLANTAS\*') { return "PLANTAS\$name" }
   if ($rel -like 'INTERNAS\A4\*') { return "INTERNAS\$name" }
   return $rel
 }

@@ -1,12 +1,11 @@
-# Galeria — Art Design Residence
+# Galeria — Symmetry
 
 Galeria de imagens, plantas, vídeo, diferenciais e andamento de obra para injeção no 3DVista, hospedada no AWS S3.
 
-- **Repositório:** https://github.com/LuizUltratour/rsf-art-design.git
-- **S3:** `s3://skylineip/Tour Virtual/rsf/rsf-artdesign/ferramentas/`
-- **Base pública:** `https://skylineip.s3.sa-east-1.amazonaws.com/Tour+Virtual/rsf/rsf-artdesign/ferramentas/`
-- **Tema:** branco e tinta (`#0E0E0E`), fundo `assets/bg.png`, logo `assets/logo.png`, botões `assets/{close,voltar,proximo}-{normal,hover,pressed}.png` (voltar/próximo usam `hover` também no estado pressionado)
-- **Fonte do conteúdo:** `assets/book-art-design_residence.pdf` — os títulos das imagens e plantas seguem o book
+- **Repositório:** https://github.com/LuizUltratour/rsf-symmetry.git
+- **S3:** `s3://skylineip/Tour Virtual/rsf/galeria-symmetry/`
+- **Base pública:** `https://skylineip.s3.sa-east-1.amazonaws.com/Tour+Virtual/rsf/galeria-symmetry/`
+- **Tema:** preto e dourado (`#D1A749`), fundo `assets/bg.png`, logo `assets/logo.png`, botões `assets/{close,voltar,proximo}-{normal,hover}.png`
 
 ## Estrutura
 
@@ -27,8 +26,7 @@ O S3 diferencia maiúsculas e minúsculas: os caminhos no código precisam ser i
 
 ## Plantas
 
-Submenus: Implantação · 58 m² · 79 m² · 90 m² · 157 m² Duplex · Decorados. Em cada metragem: planta humanizada, perspectiva (living) e planta ampliada, lado a lado.
-
+Submenus: Implantação · Tipo 01/05 · Tipo 02/04 · Tipo 03 · Tipo 06 · Decorados. Em cada tipo: planta humanizada, perspectiva (living) e planta ampliada, lado a lado.
 ## Adicionar imagem
 
 1. Coloque o original em `assets/imagens/` ou `assets/plantas/`.
@@ -48,7 +46,7 @@ render('pl-58', 'Título', 'plantas/arquivo.jpg', '58 m²');  // perspectiva, no
 ```js
 (function(){
   var s = document.createElement('script');
-  s.src = 'https://skylineip.s3.sa-east-1.amazonaws.com/Tour+Virtual/rsf/rsf-artdesign/ferramentas/inject.js?v=' + Date.now();
+  s.src = 'https://skylineip.s3.sa-east-1.amazonaws.com/Tour+Virtual/rsf/galeria-symmetry/inject.js?v=' + Date.now();
   document.head.appendChild(s);
 })();
 ```
@@ -57,6 +55,6 @@ Chamadas: `GaleriaImagens(1)`, `GaleriaPlantas(1)`, `AbrirGaleriaVideos(1)`, `Ab
 
 ## Pendências
 
-- Panoramas 360° (`assets/360/web/` e `assets/thumbs/360/`).
-- Andamento da obra: sem medição do Art Design ainda (`DATA` vazio em `obras.html`).
-
+- Logo: `assets/logo.png` é o antigo (117×26 px) — substituir por versão em alta.
+- Panoramas 360° (`assets/360/web/` e `assets/thumbs/360/`) e vídeo.
+- Andamento da obra: dados até set/2026 em `obras.html`.
